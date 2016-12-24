@@ -1,8 +1,8 @@
 ## Release Notes
 ### 1.1.0
 
-- [[Object Interface]] features
-- New built-in shapes: [[prism|Prism]] and [[ring|Ring]]
+- [[Object Bond]] that support putting two objects together
+- New built-in shapes: [[Prism]] and [[Ring]]
 
 ### 1.0.0
 
