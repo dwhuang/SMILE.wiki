@@ -52,7 +52,7 @@ In order to create a bond between two objects, a demonstrator has to bring host 
 
 # Additional examples
 
-There can be multiple host and guest bond points on each object. Images below showcase an example of screwable cubes, each containing two protruding screws (left and right) as guest bond points as well as two holes (top and front) as host bond points. A demonstrator can assemble the three cubes in a number of different ways.
+There can be multiple host and guest bond points on each object. Images below showcase an example of screwable cubes, each containing two protruding screws (left and right) as guest bond points as well as two holes (top and front) as host bond points. A demonstrator can assemble the three cubes in a number of different ways. (See `def-screw.xml`, `screw.xml`, and `screw2.xml` in the release zip file v1.1.0 for detailed definitions.)
 
 ![screwable cubes](http://dwhuang.github.io/SMILE/screenshots/screwcubes.png)
 ![screwable cubes 1](http://dwhuang.github.io/SMILE/screenshots/screwcubes1.png)
