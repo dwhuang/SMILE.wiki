@@ -14,7 +14,7 @@ Two XML elements are introduced under `<composite/>` to define host and guest bo
 - `location`: the local position of the bond point. **Default value:** `"(0, 0, 0)"`.
 - `rotation`: the local orientation of the bond point. **Default value:** `"(0, 0, 0)"`.
 
-Additionally, a `<guestBondPoint/>` element has optional attributes `initBondHostId` and `initBondTightness`. They specify the host and the tightness that the guest bond point is initially attached to when the XML file is loaded. A `<hostBondPoint/>` must contain at least one `<tightness/>` element as child. Each `<tightness/>` element defines a tightness level by providing `location` and `rotation` attributes that specify the location and orientation relative to the host bond point. Complete XML code for the bolt-and-nut example is given below:
+Additionally, a `<guestBondPoint/>` element has optional attributes `initBondHostId` and `initBondTightness`. They specify the host and the tightness that the guest bond point is initially attached to when the XML file is loaded. A `<hostBondPoint/>` must contain at least one `<tightness/>` element as child. Each `<tightness/>` element defines a tightness level by providing `location` and `rotation` attributes that specify the position and orientation of the guest bond point relative to the host bond point. Complete XML code for the bolt-and-nut example is given below:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <tabletop xmlns="http://synapse.cs.umd.edu/tabletop-xml" xspan="20" yspan="12">
