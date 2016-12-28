@@ -1,5 +1,5 @@
 ## Release Notes
-### 1.1.0
+### [1.1.0](../releases/tag/1.1.0)
 
 - [[Object Bond]] that support putting two objects together
 - New built-in shapes: [[Frustum]] and [[Ring]]
